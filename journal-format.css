@@ -7,3 +7,5 @@
 .journal-figure{margin:1.5em 0}.journal-figure img{display:block;max-width:100%;height:auto}.journal-figure figcaption{color:var(--dim,var(--muted));font: .82em/1.55 system-ui;margin:.55em 0 0;overflow-wrap:anywhere}
 
 .journal-figure-centered{text-align:center}.journal-figure-centered img{margin-inline:auto}
+
+.journal-width-half img{width:50%}.journal-width-full img{width:100%}.preview-image-control{display:block;width:100%;border:0;background:none;padding:0;text-align:inherit;cursor:pointer}.preview-image-control:hover{outline:2px solid var(--green)}#imageEdit label{margin-top:8px}.reading-toc{padding:8px 14px;border:1px solid var(--line);border-radius:6px;font:14px/1.65 system-ui}.reading-toc li+li{margin-top:5px}.reading-toc .toc-sub{margin-inline-start:16px}.read .pagination-top{margin:16px 0;border:0;padding:0}
