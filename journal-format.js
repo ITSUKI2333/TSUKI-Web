@@ -24,10 +24,10 @@ function journalFormatting(md){
  });
  md.renderer.rules.journal_figure_close=(tokens,i)=>
   (tokens[i].meta.caption?'<figcaption>'+md.utils.escapeHtml(tokens[i].meta.caption)+'</figcaption>':'')+'</figure>\n';
- const tags={u:'u',yellow:'mark',green:'mark',pink:'mark',small:'span',normal:'span',large:'span',xlarge:'span'};
+ const tags={u:'u',yellow:'mark',green:'mark',pink:'mark',small:'span',normal:'span',large:'span',xlarge:'span',red:'span',blue:'span',inkgreen:'span',line15:'span',line18:'span',line22:'span',indent:'span',space:'span'};
  md.inline.ruler.before('text','journal_format',(state,silent)=>{
   if(state.src.charCodeAt(state.pos)!==91||state.level>=state.md.options.maxNesting)return false;
-  const match=/^\[(u|yellow|green|pink|small|normal|large|xlarge|size(?:1[2-9]|[2345]\d|6[0-4]))\]/.exec(state.src.slice(state.pos,state.pos+9));
+  const match=/^\[(u|yellow|green|pink|small|normal|large|xlarge|red|blue|inkgreen|line15|line18|line22|indent|space|size(?:1[2-9]|[2345]\d|6[0-4]))\]/.exec(state.src.slice(state.pos,state.pos+20));
   if(!match)return false;
   const style=match[1],closing='[/'+style+']',start=state.pos+match[0].length;
   const end=state.src.indexOf(closing,start);
